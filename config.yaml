@@ -1,0 +1,41 @@
+server:
+  port: 8080
+  host: "0.0.0.0"
+
+minio:
+  endpoint: "localhost:9000"
+  access_key: "minioadmin"
+  secret_key: "minioadmin123"
+  use_ssl: false
+  bucket: "vector-store"
+
+qdrant:
+  url: "http://localhost:6333"
+  collection_name: "document_chunks"
+  vector_size: 768
+
+mysql:
+  host: "localhost"
+  port: 3306
+  username: "root"
+  password: "pstack_root_2025"
+  database: "s3_vector_store"
+
+ollama:
+  endpoint: "http://localhost:11434"
+  model: "nomic-embed-text"
+  timeout: "120s"
+
+processing:
+  chunk_size: 512
+  chunk_overlap: 50
+  max_file_size: "100MB"
+  supported_types:
+    - ".txt"
+    - ".md"
+    - ".pdf"
+    - ".docx"
+
+logging:
+  level: "info"
+  format: "json"

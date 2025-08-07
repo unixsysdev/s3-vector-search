@@ -1,0 +1,4 @@
+name: s3-vector-store
+language: go
+root: /root/Workspace/s3-vector-store
+description: S3-compatible vector store with automatic document vectorization
